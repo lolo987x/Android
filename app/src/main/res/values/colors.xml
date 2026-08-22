@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="police_blue">#34556A</color>
+    <color name="steel_teal">#5A7E99</color>
+    <color name="flesh">#FEE4D6</color>
+    <color name="gunmetal">#2A3439</color>
+    <color name="carmine_pink">#EB4C42</color>
+    <color name="peach_velour">#FCB38C</color>
+
+</resources>
